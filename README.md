@@ -1,4 +1,4 @@
-📁 Projetos C# .NET
+# 📁 Projetos C# .NET
 
 Esta pasta foi criada com o objetivo de organizar e centralizar meus projetos desenvolvidos em C# utilizando a plataforma .NET.
 
