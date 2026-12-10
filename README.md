@@ -1,55 +1,28 @@
-# 📁 Projetos C# .NET
+# 🟣 C# / .NET: Estudos
 
-Esta pasta foi criada com o objetivo de organizar e centralizar meus projetos desenvolvidos em C# utilizando a plataforma .NET.
+Este repositório foi criado para organizar e centralizar meus estudos em **C#** utilizando a plataforma **.NET**.
 
-🎯 Objetivo
+> Os projetos de portfólio ficam em repositórios próprios. Veja todos no meu [perfil](https://github.com/Damazio-Silva).
 
-Reunir aplicações, testes, estudos e experimentos práticos para:
+## 🎯 Objetivo
 
-Aprimorar conhecimentos em C#
+Reunir exercícios, testes e experimentos práticos para:
 
-Explorar recursos da plataforma .NET
+- Aprimorar conhecimentos em C#
+- Explorar recursos da plataforma .NET
+- Praticar boas práticas de desenvolvimento
+- Testar arquiteturas e padrões de projeto
 
-Praticar boas práticas de desenvolvimento
+## 📂 Estrutura
 
-Testar arquiteturas e padrões de projeto
+| Pasta | Conteúdo |
+|---|---|
+| *(em breve)* | Os estudos serão adicionados aqui, organizados por assunto (fundamentos, POO, ASP.NET, Entity Framework...) |
 
-Criar projetos para portfólio
+## 🛠️ Tecnologias
 
-🛠️ O que você encontrará aqui
+C# · .NET · ASP.NET Core · Entity Framework · SQL Server (quando aplicável)
 
-Nesta pasta podem estar incluídos:
-
-Aplicações Console
-
-APIs REST
-
-Projetos com ASP.NET
-
-Testes automatizados
-
-Estudos sobre orientação a objetos
-
-Experimentos com novas funcionalidades do .NET
-
-Integrações com banco de dados
-
-Projetos utilizando Entity Framework
-
-Estruturas organizadas por nível (iniciante ao avançado)
-
-🚀 Tecnologias utilizadas
-
-C#
-
-.NET
-
-ASP.NET
-
-Entity Framework
-
-SQL Server (quando aplicável)
-
-📚 Finalidade
+## 📚 Finalidade
 
 Este repositório serve como ambiente de aprendizado contínuo, prática e evolução profissional no ecossistema .NET.
